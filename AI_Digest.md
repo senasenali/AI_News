@@ -1,7 +1,9 @@
-# 🤖 AI Digest — 2026-12-05
+# 🤖 AI Digest — 2026-12-06
 
 ## OpenAI
 
+- **Joint statement from OpenAI and Anthropic on recent advances in cryptography**
+  - https://openai.com/index/joint-statement-recent-advances-cryptography
 - **Expanding AI access for California’s public servants**
   - https://openai.com/index/expanding-ai-access-california-government
 - **Sierra completes 3 months of work in 2 days with Codex**
@@ -10,8 +12,6 @@
   - https://openai.com/index/how-we-measure-alignment
 - **Intuit and OpenAI build NightFalcon to secure complex workflows**
   - https://openai.com/business/customer-stories/intuit
-- **Pillsbury is rethinking access to its collective legal knowledge**
-  - https://openai.com/business/customer-stories/pillsbury
 
 ## Hugging Face
 
