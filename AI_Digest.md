@@ -1,4 +1,4 @@
-# 🤖 AI Digest — 2026-12-07
+# 🤖 AI Digest — 2026-12-08
 
 ## OpenAI
 
@@ -15,16 +15,16 @@
 
 ## Hugging Face
 
+- **Post-quantum SSH on the Hub**
+  - https://huggingface.co/blog/ssh-post-quantum
+- **Harness Adapters for All, Now!**
+  - https://huggingface.co/blog/harness-adapters-for-all
 - **Ash: a leading Physical AI model built for the edge**
   - https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model
 - **Welcome Qwen 4: Cutting-edge intelligence on-device**
   - https://huggingface.co/blog/qwen4
 - **Molmo 3: Bringing 3D understanding and grounding to an open vision-language model**
   - https://huggingface.co/blog/allenai/molmo3
-- **VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs**
-  - https://huggingface.co/blog/qvac/visionpsy2-blog
-- **EVA-Bench Goes Multilingual: What English Scores Don't Tell You**
-  - https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual
 
 ## arXiv AI
 
