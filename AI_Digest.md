@@ -1,53 +1,53 @@
-# 🤖 AI Digest — 2026-12-09
+# 🤖 AI Digest — 2026-12-10
 
 ## OpenAI
 
+- **Honoring human rights defenders**
+  - https://openai.com/index/honoring-human-rights-defenders
+- **OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm**
+  - https://openai.com/index/violence-interventions-in-chatgpt
+- **How Mazda and OpenAI are rethinking automotive design with Astra**
+  - https://openai.com/index/mazda-openai-automotive-design-astra
+- **How much water and electricity does AI use?**
+  - https://openai.com/index/how-much-water-and-electricity-does-ai-use
 - **Scaling a coordinated response to critical vulnerabilities**
   - https://openai.com/index/vulnerability-response-with-ai
-- **Perplexity builds and secures AI search with Codex and Daybreak**
-  - https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex
-- **Millennium expands access to OpenAI models and expertise**
-  - https://openai.com/index/millennium-expands-openai-access
-- **Joint statement from OpenAI and Anthropic on recent advances in cryptography**
-  - https://openai.com/index/joint-statement-recent-advances-cryptography
-- **Expanding AI access for California’s public servants**
-  - https://openai.com/index/expanding-ai-access-california-government
 
 ## Hugging Face
 
-- **SPECTER3: Embeddings for scientific search and patent retrieval**
-  - https://huggingface.co/blog/allenai/specter3
-- **Post-quantum SSH on the Hub**
-  - https://huggingface.co/blog/ssh-post-quantum
-- **Harness Adapters for All, Now!**
-  - https://huggingface.co/blog/harness-adapters-for-all
-- **Ash: a leading Physical AI model built for the edge**
-  - https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model
-- **Welcome Qwen 4: Cutting-edge intelligence on-device**
-  - https://huggingface.co/blog/qwen4
+- **QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU**
+  - https://huggingface.co/blog/qvac/transcribepsy2
+- **Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations**
+  - https://huggingface.co/blog/evaleval-eu-ai-office
+- **What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)**
+  - https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx
+- **Agents That Wake Up: How CUGA Listens, Acts and Reports Back**
+  - https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up
+- **Can Your Agent's Memory Find the Answer? Introducing recall-eval**
+  - https://huggingface.co/blog/recall-eval
 
 ## arXiv AI
 
-- **Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy**
-  - https://arxiv.org/abs/2612.11759
-- **Agent-Driven RTL Optimization Under Constrained Interaction: An Evidence-Audited Study of Candidate Evaluation and Physical-Design Outcomes**
-  - https://arxiv.org/abs/2612.11765
-- **Graph-Grounded Multimodal Agent for Trustworthy Power-Line Operations and Maintenance**
-  - https://arxiv.org/abs/2612.11766
-- **Decomposing Where IC3 Gets Stuck with LLM Agents for Hardware Model Checking**
-  - https://arxiv.org/abs/2612.11771
-- **Learning When to Release, Revise, or Escalate Language Model Decisions with CRDO-AC Architecture**
-  - https://arxiv.org/abs/2612.11820
+- **A Controlled Benchmark of NeuralSound and Moises for Two-Stem Music Source Separation**
+  - https://arxiv.org/abs/2612.13797
+- **Human Understanding at Machine Speed: A Decision Model of Research Comprehension, with Conditional Bounds and Simulations**
+  - https://arxiv.org/abs/2612.13798
+- **SDGYM Benchmarking generative relational models for synthetic data generation**
+  - https://arxiv.org/abs/2612.13814
+- **Myla: Maximizing Yield on Lean Hardware for Resource-Constrained MoE Inference**
+  - https://arxiv.org/abs/2612.13878
+- **git-signoff: Bringing Human Accountability Back to Agent-Powered Research**
+  - https://arxiv.org/abs/2612.13894
 
 ## arXiv CL
 
-- **Reflex-Guard: A Low-Latency Guardrail for LLM Prompt Safety Using Dense Semantic Embeddings**
-  - https://arxiv.org/abs/2612.11742
-- **Does an Agent Reason in Language? Lessons from Adult Lesions for Evaluation**
-  - https://arxiv.org/abs/2612.11743
-- **Where Decisions End and Generation Begins: Discriminative Decision Primitives for Medical Agents**
-  - https://arxiv.org/abs/2612.11744
-- **Decision Models on Bengali: Accuracy, Calibration and Robustness to Romanization**
-  - https://arxiv.org/abs/2612.11745
-- **IMPACT: Measuring Conditional Workflow Responses to Single-Span Model Substitution in Stateful LLM Agents**
-  - https://arxiv.org/abs/2612.11747
+- **FineSum: Compact LLM Adaptation for Enterprise Issue Summarization and KB Retrieval**
+  - https://arxiv.org/abs/2612.13750
+- **Large language models' biased associations towards people with HIV**
+  - https://arxiv.org/abs/2612.13754
+- **Dial2Lang: Distilling Linguistic Memory for Emergent Language and Zero-Shot Transfer with LLMs**
+  - https://arxiv.org/abs/2612.13755
+- **SeaMem: Structured Evidence Access for Long-Term Agent Memory**
+  - https://arxiv.org/abs/2612.13756
+- **Reflections of Human Mathematical Cognition in NLP Corpora and Large Language Models**
+  - https://arxiv.org/abs/2612.13889
