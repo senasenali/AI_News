@@ -1,53 +1,53 @@
-# 🤖 AI Digest — 2026-12-10
+# 🤖 AI Digest — 2026-12-11
 
 ## OpenAI
 
+- **Investing in San Francisco**
+  - https://openai.com/index/investing-in-san-francisco-housing
 - **Honoring human rights defenders**
   - https://openai.com/index/honoring-human-rights-defenders
+- **Additional privacy information for Australian users**
+  - https://openai.com/policies/au-privacy-information
+- **Reconstructing molecular structures with AI**
+  - https://openai.com/index/reconstructing-molecular-structures-with-ai
 - **OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm**
   - https://openai.com/index/violence-interventions-in-chatgpt
-- **How Mazda and OpenAI are rethinking automotive design with Astra**
-  - https://openai.com/index/mazda-openai-automotive-design-astra
-- **How much water and electricity does AI use?**
-  - https://openai.com/index/how-much-water-and-electricity-does-ai-use
-- **Scaling a coordinated response to critical vulnerabilities**
-  - https://openai.com/index/vulnerability-response-with-ai
 
 ## Hugging Face
 
+- **Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?**
+  - https://huggingface.co/blog/training-swarms-part-2
+- **Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets**
+  - https://huggingface.co/blog/hf-s3ream
+- **The Open Data Behind Nemotron Models**
+  - https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models
+- **Training the next Olmo with Google Cloud TPUs**
+  - https://huggingface.co/blog/allenai/google-cloud-neurips
 - **QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU**
   - https://huggingface.co/blog/qvac/transcribepsy2
-- **Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations**
-  - https://huggingface.co/blog/evaleval-eu-ai-office
-- **What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)**
-  - https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx
-- **Agents That Wake Up: How CUGA Listens, Acts and Reports Back**
-  - https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up
-- **Can Your Agent's Memory Find the Answer? Introducing recall-eval**
-  - https://huggingface.co/blog/recall-eval
 
 ## arXiv AI
 
-- **A Controlled Benchmark of NeuralSound and Moises for Two-Stem Music Source Separation**
-  - https://arxiv.org/abs/2612.13797
-- **Human Understanding at Machine Speed: A Decision Model of Research Comprehension, with Conditional Bounds and Simulations**
-  - https://arxiv.org/abs/2612.13798
-- **SDGYM Benchmarking generative relational models for synthetic data generation**
-  - https://arxiv.org/abs/2612.13814
-- **Myla: Maximizing Yield on Lean Hardware for Resource-Constrained MoE Inference**
-  - https://arxiv.org/abs/2612.13878
-- **git-signoff: Bringing Human Accountability Back to Agent-Powered Research**
-  - https://arxiv.org/abs/2612.13894
+- **Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening**
+  - https://arxiv.org/abs/2612.15599
+- **ChEBI2Logic: Natural Language to Logic Translation for Chemical Classification**
+  - https://arxiv.org/abs/2612.15625
+- **Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation**
+  - https://arxiv.org/abs/2612.15631
+- **Preference-Guided Algorithms for Multi-objective Boolean Optimisation Problems**
+  - https://arxiv.org/abs/2612.15677
+- **Harness/Model Co-Design at the Architectural Level via Programmable Latent Context**
+  - https://arxiv.org/abs/2612.15697
 
 ## arXiv CL
 
-- **FineSum: Compact LLM Adaptation for Enterprise Issue Summarization and KB Retrieval**
-  - https://arxiv.org/abs/2612.13750
-- **Large language models' biased associations towards people with HIV**
-  - https://arxiv.org/abs/2612.13754
-- **Dial2Lang: Distilling Linguistic Memory for Emergent Language and Zero-Shot Transfer with LLMs**
-  - https://arxiv.org/abs/2612.13755
-- **SeaMem: Structured Evidence Access for Long-Term Agent Memory**
-  - https://arxiv.org/abs/2612.13756
-- **Reflections of Human Mathematical Cognition in NLP Corpora and Large Language Models**
-  - https://arxiv.org/abs/2612.13889
+- **Right Answer, Wrong Register: Evaluating Frontier LLMs on Code-Switched Moroccan Darija**
+  - https://arxiv.org/abs/2612.15506
+- **A List a Model May Read Is Not a Lookup: In-Context Tool Registries Fix Over-Refusal but Not Fabrication**
+  - https://arxiv.org/abs/2612.15508
+- **ChronoRAG-G: Slot-Grounded Temporal Evidence Resolution With Ordered Obligations Over a Graph-Structured Context Corpus**
+  - https://arxiv.org/abs/2612.15511
+- **ST-Crisis: A Diagnostic Benchmark for Spatiotemporal Grounding in Crisis Communication**
+  - https://arxiv.org/abs/2612.15514
+- **Building concordant, contamination-resistant synthetic replacements for private clinical LLM benchmarks**
+  - https://arxiv.org/abs/2612.15517
