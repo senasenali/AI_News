@@ -1,4 +1,4 @@
-# 🤖 AI Digest — 2026-12-13
+# 🤖 AI Digest — 2026-12-14
 
 ## OpenAI
 
@@ -28,6 +28,16 @@
 
 ## arXiv AI
 
+- **Auditing Semantic Fidelity in Autonomous Formalisation: Evidence from Anthropic's Lean Mechanisation of Fermat's Last Theorem**
+  - https://arxiv.org/abs/2612.17398
+- **LLMs as Automated Trading Strategy Generators**
+  - https://arxiv.org/abs/2612.17405
+- **Disentangling Answer Correctness and Evidence Provenance in Retrieval-Augmented Generation for Engineering Standards**
+  - https://arxiv.org/abs/2612.17422
+- **Parasitic-Free Three-Frequency Laws for Positive Relaxation Ports**
+  - https://arxiv.org/abs/2612.17425
+- **Proof-carrying hypothesis testing: certified statistical inference by AI**
+  - https://arxiv.org/abs/2612.17446
 
 ## arXiv CL
 
