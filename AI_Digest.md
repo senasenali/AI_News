@@ -1,17 +1,17 @@
-# 🤖 AI Digest — 2026-12-15
+# 🤖 AI Digest — 2026-12-16
 
 ## OpenAI
 
-- **The judgement bubble**
-  - https://openai.com/index/the-judgement-bubble
+- **How Deutsche Telekom turns conversation into connection**
+  - https://openai.com/business/customer-stories/deutsche-telekom-iaw
 - **Dynamic Weird Machine Programming**
   - https://openai.com/index/dynamic-weird-machine-programming
+- **The judgement bubble**
+  - https://openai.com/index/the-judgement-bubble
 - **AI use is accelerating. So is the gap between companies.**
   - https://openai.com/index/enterprise-ai-in-2027
 - **How Meesho lets AI clear low-risk pull requests**
   - https://openai.com/business/customer-stories/meesho-code-review-codex
-- **OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”**
-  - https://openai.com/index/norad-tracks-santa-2026
 
 ## Hugging Face
 
@@ -28,16 +28,16 @@
 
 ## arXiv AI
 
-- **Is It Culture or Numbers? Disentangling Cultural Bias from Numerical Fragility in LLM Mathematical Reasoning**
-  - https://arxiv.org/abs/2612.19048
-- **The Last Mile of Model Safety: Targeted Model Repair**
-  - https://arxiv.org/abs/2612.19057
-- **CloudGym: Can AI Agents Manage Shared Cloud Infrastructure?**
-  - https://arxiv.org/abs/2612.19067
-- **ProSGS: Spatiotemporal Turbulence Generation via Probabilistic Subgrid-Scale Closure**
-  - https://arxiv.org/abs/2612.19157
-- **Position: A Blueprint for the Reflect-Abstract-Integrate Architecture for Agent Self-Evolution from Production Failures**
-  - https://arxiv.org/abs/2612.19200
+- **An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification**
+  - https://arxiv.org/abs/2612.22966
+- **SkillRefiner: Offline Skill Refinement from Historical Agent Traces**
+  - https://arxiv.org/abs/2612.22969
+- **Beyond Getting It Done: Decoupling What Agents Achieve from How They See and Act**
+  - https://arxiv.org/abs/2612.22981
+- **Let Solvers Reason and Models Understand: Proof-Obligation-Guided Bridging**
+  - https://arxiv.org/abs/2612.22994
+- **Chain-of-Thought Reliance does not Guarantee Monitorability**
+  - https://arxiv.org/abs/2612.22997
 
 ## arXiv CL
 
