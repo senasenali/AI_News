@@ -1,4 +1,4 @@
-# 🤖 AI Digest — 2026-12-20
+# 🤖 AI Digest — 2026-12-21
 
 ## OpenAI
 
