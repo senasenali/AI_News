@@ -1,30 +1,30 @@
-# 🤖 AI Digest — 2026-12-21
+# 🤖 AI Digest — 2026-12-22
 
 ## OpenAI
 
-- **Staying in the loop: Measuring human oversight of agent-mediated AI research**
-  - https://openai.com/index/human-oversight-of-ai-research
-- **How we built Intelligent UI in ChatGPT**
-  - https://openai.com/index/how-we-built-intelligent-ui
-- **Introducing GPT-Live-1.2 with full-duplex video**
-  - https://openai.com/index/introducing-gpt-live-1-2
-- **How a small wealth firm puts ChatGPT, Codex, and dots to work**
-  - https://openai.com/business/customer-stories/abundance-wealth-counselors
-- **Qodo reviews code 1.5x as fast with 50% fewer tokens**
-  - https://openai.com/business/customer-stories/qodo
+- **Introducing OpenAI Voyager**
+  - https://openai.com/index/voyager
+- **GPT-Ada helps physicists make progress on decades-old problems**
+  - https://openai.com/index/gpt-ada-physics
+- **The next generation of game development**
+  - https://openai.com/index/next-generation-game-development
+- **Hebbia gets the right answer in 40% fewer steps with GPT-6.3**
+  - https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra
+- **Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak**
+  - https://openai.com/index/introducing-gpt-6-2-cyber
 
 ## Hugging Face
 
-- **Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters**
-  - https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts
+- **Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters**
+  - https://huggingface.co/blog/LiquidAI/lfm3-dflash2
+- **From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano**
+  - https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck
 - **The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level**
   - https://huggingface.co/blog/qwen4-harness-adapters
 - **Adding segmentation and text-free pointing to vLLM for Molmo 3**
   - https://huggingface.co/blog/allenai/molmo3-vllm
 - **Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch**
   - https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2
-- **Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness**
-  - https://huggingface.co/blog/mapping-evaluation-ecosystem
 
 ## arXiv AI
 
