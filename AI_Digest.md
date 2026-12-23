@@ -1,17 +1,17 @@
-# 🤖 AI Digest — 2026-12-22
+# 🤖 AI Digest — 2026-12-23
 
 ## OpenAI
 
+- **The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra**
+  - https://openai.com/index/chatgpt-financial-services-updates
+- **An update on OpenAI’s approach to safety cases**
+  - https://openai.com/index/openai-safety-cases-update
+- **Opening an OpenAI Office in Canada**
+  - https://openai.com/index/opening-an-openai-office-in-canada
 - **Introducing OpenAI Voyager**
   - https://openai.com/index/voyager
 - **GPT-Ada helps physicists make progress on decades-old problems**
   - https://openai.com/index/gpt-ada-physics
-- **The next generation of game development**
-  - https://openai.com/index/next-generation-game-development
-- **Hebbia gets the right answer in 40% fewer steps with GPT-6.3**
-  - https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra
-- **Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak**
-  - https://openai.com/index/introducing-gpt-6-2-cyber
 
 ## Hugging Face
 
