@@ -1,17 +1,17 @@
-# 🤖 AI Digest — 2026-12-23
+# 🤖 AI Digest — 2026-12-24
 
 ## OpenAI
 
+- **Animating worlds**
+  - https://openai.com/index/animating-worlds
+- **A Sonnet for Another Machine**
+  - https://openai.com/index/surprising-agent-behavior-in-eim1
 - **The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra**
   - https://openai.com/index/chatgpt-financial-services-updates
 - **An update on OpenAI’s approach to safety cases**
   - https://openai.com/index/openai-safety-cases-update
 - **Opening an OpenAI Office in Canada**
   - https://openai.com/index/opening-an-openai-office-in-canada
-- **Introducing OpenAI Voyager**
-  - https://openai.com/index/voyager
-- **GPT-Ada helps physicists make progress on decades-old problems**
-  - https://openai.com/index/gpt-ada-physics
 
 ## Hugging Face
 
