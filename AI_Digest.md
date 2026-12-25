@@ -1,4 +1,4 @@
-# 🤖 AI Digest — 2026-12-24
+# 🤖 AI Digest — 2026-12-25
 
 ## OpenAI
 
@@ -28,6 +28,16 @@
 
 ## arXiv AI
 
+- **(Why) Are AI Models Dishonest?**
+  - https://arxiv.org/abs/2612.37768
+- **Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems**
+  - https://arxiv.org/abs/2612.37838
+- **The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs**
+  - https://arxiv.org/abs/2612.37840
+- **MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading**
+  - https://arxiv.org/abs/2612.37875
+- **Rethinking Abstraction in AI**
+  - https://arxiv.org/abs/2612.37879
 
 ## arXiv CL
 
