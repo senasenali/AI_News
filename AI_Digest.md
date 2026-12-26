@@ -1,4 +1,4 @@
-# 🤖 AI Digest — 2026-12-25
+# 🤖 AI Digest — 2026-12-26
 
 ## OpenAI
 
@@ -28,16 +28,26 @@
 
 ## arXiv AI
 
-- **(Why) Are AI Models Dishonest?**
-  - https://arxiv.org/abs/2612.37768
-- **Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems**
-  - https://arxiv.org/abs/2612.37838
-- **The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs**
-  - https://arxiv.org/abs/2612.37840
-- **MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading**
-  - https://arxiv.org/abs/2612.37875
-- **Rethinking Abstraction in AI**
-  - https://arxiv.org/abs/2612.37879
+- **What Language Model Agents Can Infer from the Weights of DNA and Protein Models**
+  - https://arxiv.org/abs/2612.39780
+- **Safe Automated Research**
+  - https://arxiv.org/abs/2612.39815
+- **Design and Analysis of Nano Medical Foundation Models**
+  - https://arxiv.org/abs/2612.39824
+- **Incremental Observation Opportunity Generation for Rolling Satellite Scheduling of Moving Vessels**
+  - https://arxiv.org/abs/2612.39826
+- **Can Scalability Laws Extrapolate? A Cross-Domain Benchmark of Retrograde Performance Curves**
+  - https://arxiv.org/abs/2612.39836
 
 ## arXiv CL
 
+- **PeerEval: An Open Toolkit and Leaderboard for Ranking LLMs by Peer Review**
+  - https://arxiv.org/abs/2612.39779
+- **HandyMem: A Live Conversational Memory System for Edge Devices**
+  - https://arxiv.org/abs/2612.39825
+- **Is Multimodal Robustness Really Multimodal? Auditing and Matching Modality Utility under Text Degradation**
+  - https://arxiv.org/abs/2612.39838
+- **What Does Another Question Add? Speech Scores, Follow-up Items, and Interview Text at PHQ-9 Thresholds**
+  - https://arxiv.org/abs/2612.39864
+- **ALET: Evaluating When and How to Call Tools in Turkish Conversations**
+  - https://arxiv.org/abs/2612.39880
