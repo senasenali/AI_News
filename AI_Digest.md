@@ -1,4 +1,4 @@
-# 🤖 AI Digest — 2026-12-29
+# 🤖 AI Digest — 2026-12-30
 
 ## OpenAI
 
@@ -31,3 +31,13 @@
 
 ## arXiv CL
 
+- **Accent Bias in Automatic Speech Recognition for South and Southeast Asian English Speakers**
+  - https://arxiv.org/abs/2612.41478
+- **Compositional Gender Associations in Language Models**
+  - https://arxiv.org/abs/2612.41493
+- **AutoResearch-SQL: Evaluating LLM Agents for Text-to-SQL Model Improvement**
+  - https://arxiv.org/abs/2612.41495
+- **Learned Rhythmic Transport for Compact Persian Poetic Meter Recognition**
+  - https://arxiv.org/abs/2612.41526
+- **TurkicLex: A Lexical Knowledge Graph for the Turkic Languages**
+  - https://arxiv.org/abs/2612.41561
