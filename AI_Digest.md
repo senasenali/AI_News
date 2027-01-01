@@ -1,4 +1,4 @@
-# 🤖 AI Digest — 2026-12-31
+# 🤖 AI Digest — 2027-01-01
 
 ## OpenAI
 
@@ -15,6 +15,8 @@
 
 ## Hugging Face
 
+- **Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data**
+  - https://huggingface.co/blog/agentic-resource-discovery
 - **Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters**
   - https://huggingface.co/blog/LiquidAI/lfm3-dflash2
 - **From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano**
@@ -23,8 +25,6 @@
   - https://huggingface.co/blog/qwen4-harness-adapters
 - **Adding segmentation and text-free pointing to vLLM for Molmo 3**
   - https://huggingface.co/blog/allenai/molmo3-vllm
-- **Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch**
-  - https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2
 
 ## arXiv AI
 
