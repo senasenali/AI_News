@@ -1,4 +1,4 @@
-# 🤖 AI Digest — 2027-01-01
+# 🤖 AI Digest — 2027-01-02
 
 ## OpenAI
 
@@ -28,6 +28,16 @@
 
 ## arXiv AI
 
+- **SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference**
+  - https://arxiv.org/abs/2612.49216
+- **An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR**
+  - https://arxiv.org/abs/2612.49247
+- **Akili: Recognition of Prior Exposure Under Bounded Language Model Memory**
+  - https://arxiv.org/abs/2612.49257
+- **Model-dependent effects of scientific investigation protocols on large language model agents evaluating fungal electrical patterns**
+  - https://arxiv.org/abs/2612.49295
+- **On the reliability of introspective self-reports in language models**
+  - https://arxiv.org/abs/2612.49305
 
 ## arXiv CL
 
